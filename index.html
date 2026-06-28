@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>WEACE AI, AI consulting and automation for every angle of your business</title>
+<meta name="description" content="WEACE AI helps businesses put AI to work with strategy, automation, integration, and team training. Tell us what is slowing you down and we build the fix." />
+<style>
+  :root{
+    color-scheme: dark;
+    --bg0:#050b1c;
+    --bg1:#0a1838;
+    --ink:#eaf1ff;
+    --muted:#9db0d4;
+    --line:rgba(120,165,255,.22);
+    --blue:#2b7cff;
+    --blue2:#1657e0;
+    --glow:#37b7ff;
+    --card:rgba(255,255,255,.045);
+    --field:rgba(255,255,255,.06);
+  }
+  *,*::before,*::after{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    font-family: ui-sans-serif, system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color:var(--ink);
+    font-size:17px;
+    line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+    background:
+      radial-gradient(1200px 600px at 80% -5%, rgba(55,183,255,.18), transparent 60%),
+      radial-gradient(900px 500px at -10% 10%, rgba(43,124,255,.16), transparent 55%),
+      linear-gradient(180deg, var(--bg1) 0%, var(--bg0) 60%);
+    background-attachment:fixed;
+    min-height:100vh;
+  }
+  .wrap{max-width:540px;margin:0 auto;padding:0 18px 56px;}
+
+  .brand{display:flex;align-items:center;gap:12px;padding:20px 0 6px;}
+  .mark{
+    width:44px;height:44px;border-radius:11px;flex:0 0 auto;
+    background:linear-gradient(160deg,#2f86ff,#1248c9);
+    box-shadow:0 0 0 1px rgba(120,170,255,.35), 0 8px 22px rgba(43,124,255,.35);
+    display:flex;align-items:center;justify-content:center;
+  }
+  .mark svg{width:26px;height:26px;}
+  .brandname{font-weight:900;letter-spacing:1px;font-size:20px;}
+  .brandtag{display:block;font-weight:700;font-size:10px;letter-spacing:1.5px;color:var(--glow);}
+
+  .hero{padding:18px 0 4px;}
+  h1{font-size:34px;line-height:1.1;margin:6px 0 2px;font-weight:900;letter-spacing:-.5px;}
+  h1 .accent{color:var(--blue);}
+  .tagline{font-size:19px;font-weight:800;margin:10px 0 12px;color:var(--ink);}
+  .sub{font-size:16px;color:var(--muted);margin:0 0 16px;border-left:3px solid var(--blue);padding-left:12px;}
+
+  .chips{display:grid;grid-template-columns:1fr;gap:10px;margin:14px 0 6px;}
+  .chip{
+    display:flex;align-items:center;gap:12px;background:var(--card);
+    border:1px solid var(--line);border-radius:12px;padding:13px 14px;font-weight:700;font-size:15px;
+  }
+  .chip .dot{
+    width:30px;height:30px;border-radius:9px;flex:0 0 auto;
+    background:linear-gradient(160deg,#2f86ff,#1248c9);
+    box-shadow:0 0 14px rgba(43,124,255,.45);
+  }
+
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:18px;
+    padding:20px;margin:18px 0;
+    box-shadow:0 18px 50px rgba(3,10,30,.5);
+  }
+  .card h2{font-size:22px;margin:0 0 4px;font-weight:900;}
+  .card p.lead{margin:0 0 12px;color:var(--muted);font-size:15px;}
+
+  label{display:block;font-weight:700;font-size:14px;margin:13px 0 6px;color:var(--ink);}
+  input,select,textarea{
+    width:100%;font-size:16px;padding:14px;border:1px solid var(--line);
+    border-radius:12px;background:var(--field);color:var(--ink);font-family:inherit;
+  }
+  input::placeholder,textarea::placeholder{color:#7e93b8;}
+  select{appearance:none;}
+  select option{color:#0a1838;}
+  textarea{min-height:84px;resize:vertical;}
+  input:focus,select:focus,textarea:focus{outline:3px solid rgba(55,183,255,.3);border-color:var(--glow);}
+
+  .btn{
+    display:block;width:100%;text-align:center;cursor:pointer;border:none;
+    border-radius:14px;font-weight:900;font-size:19px;padding:18px;margin-top:18px;color:#fff;
+    background:linear-gradient(180deg,#2f86ff,#1450d6);
+    box-shadow:0 10px 28px rgba(43,124,255,.45);letter-spacing:.3px;
+  }
+  .btn:active{transform:translateY(1px);}
+  .btn .cal{margin-right:8px;}
+
+  .err{display:none;color:#ff9aa6;font-size:14px;margin-top:10px;}
+  .ok{display:none;text-align:center;padding:18px 6px;}
+  .ok h2{color:var(--glow);}
+
+  .strip{border-top:1px solid var(--line);margin-top:26px;padding-top:18px;}
+  .strip .label{font-weight:800;font-size:14px;color:var(--ink);margin-bottom:12px;}
+  .strip .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;}
+  .strip .item{display:flex;align-items:center;gap:10px;color:var(--muted);font-weight:700;font-size:13px;}
+  .strip .item .b{width:26px;height:26px;border-radius:8px;flex:0 0 auto;background:rgba(43,124,255,.18);border:1px solid var(--line);}
+  .foot{text-align:center;color:var(--muted);font-size:12px;margin-top:24px;}
+</style>
+</head>
+<body>
+  <div class="wrap">
+
+    <div class="brand">
+      <span class="mark" aria-hidden="true">
+        <svg viewBox="0 0 64 48" xmlns="http://www.w3.org/2000/svg">
+          <path d="M4 4 L16 4 L24 30 L32 8 L40 30 L48 4 L60 4 L46 44 L34 44 L32 36 L30 44 L18 44 Z" fill="#ffffff"/>
+        </svg>
+      </span>
+      <span>
+        <span class="brandname">WEACE AI</span>
+        <span class="brandtag">AI CONSULTING AND AUTOMATION</span>
+      </span>
+    </div>
+
+    <div class="hero">
+      <h1>AI Consultation <span class="accent">and Solutions</span></h1>
+      <p class="tagline">For every angle of your business.</p>
+      <p class="sub">We help businesses put AI to work with strategy, automation, integration, and team training. Tell us what is slowing you down and we build the fix.</p>
+
+      <div class="chips">
+        <div class="chip"><span class="dot"></span>AI Roadmaps</div>
+        <div class="chip"><span class="dot"></span>Workflow Automation</div>
+        <div class="chip"><span class="dot"></span>CRM and System Integration</div>
+        <div class="chip"><span class="dot"></span>Team Training and Support</div>
+      </div>
+    </div>
+
+    <div class="card" id="formcard">
+      <h2>Book a Consultation</h2>
+      <p class="lead">Answer a few quick things and we will reach out at a time that works for you.</p>
+
+      <form id="leadform" novalidate>
+        <label for="name">Your name</label>
+        <input id="name" name="name" type="text" autocomplete="name" required placeholder="First and last" />
+
+        <label for="business">Business name</label>
+        <input id="business" name="business" type="text" required placeholder="Your company" />
+
+        <label for="phone">Best phone number</label>
+        <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="Where we can reach you" />
+
+        <label for="trade">What kind of business do you run</label>
+        <input id="trade" name="trade" type="text" required placeholder="For example HVAC, retail, law firm, agency" />
+
+        <label for="besttime">When is a good time to reach you</label>
+        <select id="besttime" name="besttime" required>
+          <option value="" disabled selected>Choose one</option>
+          <option>Morning</option>
+          <option>Midday</option>
+          <option>Afternoon</option>
+          <option>Evening</option>
+          <option>Anytime</option>
+        </select>
+
+        <label for="help">What do you want AI to help with in your business</label>
+        <textarea id="help" name="help" placeholder="For example answer calls, run ads, build a chatbot, follow up on leads, automate paperwork"></textarea>
+
+        <button class="btn" type="submit" id="submitbtn"><span class="cal">&#128197;</span>Book my consultation</button>
+        <div class="err" id="formerr">Something went wrong. Please try again in a moment.</div>
+      </form>
+
+      <div class="ok" id="okstate">
+        <h2>You are booked in.</h2>
+        <p>Thanks. We will reach out at the time you picked to map out how AI can help your business.</p>
+      </div>
+    </div>
+
+    <div class="strip">
+      <div class="label">Custom AI solutions for</div>
+      <div class="grid">
+        <div class="item"><span class="b"></span>Operations</div>
+        <div class="item"><span class="b"></span>Sales</div>
+        <div class="item"><span class="b"></span>Marketing</div>
+        <div class="item"><span class="b"></span>Customer Experience</div>
+      </div>
+      <div class="foot">WEACE AI. We reach out to you, we do not spam you.</div>
+    </div>
+
+  </div>
+
+<script>
+  // Meta pixel. Paste the numeric id into PIXEL_ID before going live.
+  var PIXEL_ID = "REPLACE_WITH_PIXEL_ID";
+  (function(){
+    if(PIXEL_ID && PIXEL_ID.indexOf("REPLACE") === -1){
+      !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+      n.push=n;n.loaded=!0;n.version="2.0";n.queue=[];t=b.createElement(e);t.async=!0;
+      t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,"script",
+      "https://connect.facebook.net/en_US/fbevents.js");
+      fbq("init", PIXEL_ID);
+      fbq("track", "PageView");
+    }
+  })();
+  function track(evt){ if(window.fbq){ try{ fbq("track", evt); }catch(e){} } }
+
+  // Formspree endpoint. Create a free form at formspree.io, then paste your
+  // endpoint below in place of the placeholder. It looks like:
+  // https://formspree.io/f/abcdwxyz
+  var FORMSPREE_ENDPOINT = "https://formspree.io/f/xlgynbyv";
+
+  var form = document.getElementById("leadform");
+  var okState = document.getElementById("okstate");
+  var errBox = document.getElementById("formerr");
+  var btn = document.getElementById("submitbtn");
+
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+    errBox.style.display = "none";
+    if(!form.checkValidity()){ form.reportValidity(); return; }
+
+    var payload = {
+      name: form.name.value.trim(),
+      business: form.business.value.trim(),
+      phone: form.phone.value.trim(),
+      trade: form.trade.value.trim(),
+      besttime: form.besttime.value,
+      help: form.help.value.trim(),
+      source: "Facebook ad",
+      submittedat: new Date().toISOString(),
+      _subject: "New WEACE AI lead from the Facebook ad"
+    };
+
+    track("Lead");
+
+    function showOk(){ form.style.display = "none"; okState.style.display = "block"; }
+
+    if(!FORMSPREE_ENDPOINT || FORMSPREE_ENDPOINT.indexOf("REPLACE") !== -1){
+      console.log("Lead captured (Formspree endpoint not set yet):", payload);
+      showOk();
+      return;
+    }
+
+    btn.disabled = true; btn.textContent = "Sending...";
+    fetch(FORMSPREE_ENDPOINT, {
+      method: "POST",
+      headers: {"Content-Type": "application/json", "Accept": "application/json"},
+      body: JSON.stringify(payload)
+    }).then(function(r){
+      if(!r.ok) throw new Error("bad status");
+      showOk();
+    }).catch(function(){
+      btn.disabled = false; btn.textContent = "Book my consultation";
+      errBox.style.display = "block";
+    });
+  });
+</script>
+</body>
+</html>

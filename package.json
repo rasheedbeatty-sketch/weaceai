@@ -1,0 +1,9 @@
+{
+  "name": "weaceai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "WEACE AI Facebook ad landing page",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
